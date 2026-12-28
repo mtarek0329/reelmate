@@ -1,4 +1,4 @@
-# Movie Recommender
+# Reelmate
 
 A command-line program that suggests movies and builds a weekly watch plan. University project for an AI course.
 
